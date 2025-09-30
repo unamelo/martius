@@ -1,5 +1,6 @@
 # Martius
 AI-augemented career advisor platform.
+@Clone from private personal project belongs to classrom
 
 ## Overview
 
@@ -105,3 +106,4 @@ AI-augemented career advisor platform.
 - Define their professional profile
 - Ask LLM model about career advice
 - Save advice items and plans for further reference
+
