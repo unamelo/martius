@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Martius - Your Career Advisor</title>
+
+    <style>
+      /* Debug styles to ensure the page is loading */
+      body { background-color: #ffffff; font-family: Arial, sans-serif; }
+      #root { min-height: 100vh; }
+      #debug-container { position: fixed; bottom: 10px; right: 10px; background: #eee; padding: 10px; border: 1px solid #ccc; z-index: 9999; }
+    </style>
+  </head>
+  <body>
+    <!-- Fallback content in case React doesn't render -->
+    <div id="root">
+      <div style="padding: 20px; text-align: center;">
+        <h2>Loading Application...</h2>
+        <p>If you see this message for more than a few seconds, there might be an issue with the application loading.</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
